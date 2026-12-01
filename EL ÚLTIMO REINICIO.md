@@ -12,23 +12,23 @@ Niveles del juego
 
 Nivel 1: La ciudad caída
 
-![Nivel 1](img/nivel1.jpg)
+![Nivel 1](nivel1.jpg)
 
 Nivel 2: El metro abandonado
 
-![Nivel 2](img/nivel2.jpg)
+![Nivel 2](nivel2.jpg)
 
 Nivel 3: La fábrica tóxica
 
-![Nivel 3](img/nivel3.jpg)
+![Nivel 3](nivel3.jpg)
 
 Nivel 4: El laboratorio secreto
 
-![Nivel 4](img/nivel4.jpg)
+![Nivel 4](nivel4.jpg)
 
 Nivel 5: El núcleo de ATLAS
 
-![Nivel 5](img/nivel5.jpg)
+![Nivel 5](nivel5.jpg)
 
 Controles
 
@@ -45,8 +45,8 @@ Tecnología utilizada
 
 Integrantes
 
-- Erick Andre Nieto Moscoso
-- Michael Monsalve Gomez
+- Erick Andre Nieto Moscoso||1089601776||e.nieto@utp.edu.co||
+- Michael Monsalve Gomez||1030140824||maicol.gomez@utp.edu.co||
 
 Finales posibles
 
