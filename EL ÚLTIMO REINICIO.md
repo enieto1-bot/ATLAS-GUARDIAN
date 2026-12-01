@@ -46,7 +46,7 @@ Tecnología utilizada
 Integrantes
 
 - Erick Andre Nieto Moscoso||1089601776||e.nieto@utp.edu.co||enieto1-bot
-- Michael Monsalve Gomez||1030140824||maicol.gomez@utp.edu.co||
+- Michael Monsalve Gomez||1030140824||maicol.gomez@utp.edu.co||Maicolgomez-crypto
 
 Finales posibles
 
